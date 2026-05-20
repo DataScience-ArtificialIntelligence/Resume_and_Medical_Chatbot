@@ -1,3 +1,7 @@
+![Repo visits](https://hits.sh/github.com/DataScience-ArtificialIntelligence/Resume_and_Medical_Chatbot.svg?label=repo%20visits)
+![GitHub stars](https://img.shields.io/github/stars/DataScience-ArtificialIntelligence/Resume_and_Medical_Chatbot?style=logo&logo=github&label=⭐%20Stars) 
+![GitHub forks](https://img.shields.io/github/forks/DataScience-ArtificialIntelligence/Resume_and_Medical_Chatbot?style=social)
+
 # Team Members  
 Abhinandan Kumar - 23BDS001
 Amarjeet Raj -23BDS006
